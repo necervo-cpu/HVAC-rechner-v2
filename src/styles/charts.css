@@ -1,0 +1,63 @@
+/**
+ * Modul: Inline-SVG-Diagramme im Apple-Analytics-Look (src/styles/charts.css)
+ */
+
+.ios-chart-card {
+  position: relative;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: 0;
+  overflow: hidden;
+}
+
+.ios-chart-stage {
+  position: relative;
+  width: 100%;
+}
+
+.ios-chart-grid-line {
+  stroke: var(--border-subtle);
+  stroke-width: 1px;
+  stroke-dasharray: 3 4;
+}
+
+.ios-chart-axis-label {
+  font-size: 11px;
+  fill: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ios-chart-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--bg-glass);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--border-glass-rim);
+  border-radius: 10px;
+  padding: 6px 10px;
+  color: var(--text-primary);
+  font-size: 12px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.chart-stop-top {
+  stop-color: var(--chart-area-top);
+}
+
+.chart-stop-bottom {
+  stop-color: var(--chart-area-bottom);
+}
+
+@media (prefers-contrast: more) {
+  .ios-chart-tooltip {
+    background: var(--bg-surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

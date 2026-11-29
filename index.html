@@ -36,12 +36,19 @@
         document.documentElement.setAttribute('data-theme', theme);
       })();
     </script>
-    <style>select.ag-select-input{appearance:none}select.ag-select-input::picker-icon{display:none}</style>
-    <script type="module" crossorigin src="./assets/index-jZSgX8Qx.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/fgas-CxaLEwxr.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CX4zsp8s.css">
-  <link rel="manifest" href="./manifest.webmanifest"></head>
+    <style>
+      select.ag-select-input {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+      }
+      select.ag-select-input::picker-icon {
+        display: none;
+      }
+    </style>
+  </head>
   <body>
     <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

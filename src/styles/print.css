@@ -1,0 +1,95 @@
+/**
+ * Modul: Druckansicht für Baustellen-Dokumentation (@media print)
+ */
+
+@page {
+  margin: 14mm;
+}
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  html,
+  body,
+  #root {
+    background: #ffffff !important;
+    color: #111113 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: auto !important;
+  }
+
+  .app-sidebar,
+  .app-drawer-backdrop,
+  .mobile-topbar,
+  .desktop-actionbar,
+  .bottom-edge-fade,
+  .toast-pill,
+  .update-overlay,
+  .update-card,
+  .range-slider-container,
+  [aria-label='Ergebnis teilen'],
+  [aria-label='Ergebnis kopiert'] {
+    display: none !important;
+  }
+
+  .app-main-area {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: auto !important;
+  }
+
+  .app-content-container {
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .sticky,
+  [class*='sticky'] {
+    position: static !important;
+  }
+
+  .ios-card,
+  .ios-chart-card,
+  section,
+  aside {
+    background: #ffffff !important;
+    color: #111113 !important;
+    border-color: #d1d5db !important;
+  }
+
+  section,
+  .ios-card,
+  .ios-chart-card,
+  svg,
+  aside,
+  table,
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  [data-theme='dark'],
+  [data-theme='light'],
+  :root {
+    --bg-canvas: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-surface-elevated: #f8fafc;
+    --bg-elevated: #ffffff;
+    --text-primary: #111113;
+    --text-secondary: #374151;
+    --text-muted: #4b5563;
+    --text-tertiary: #4b5563;
+    --border-subtle: #d1d5db;
+    --border-separator: #d1d5db;
+    --surface-inner-bg: #f8fafc;
+  }
+}

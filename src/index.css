@@ -1,0 +1,30 @@
+@import './styles/global.css' layer(base);
+@import './styles/tokens.css' layer(base);
+@import 'tailwindcss';
+@import './styles/layout.css';
+@import './styles/components.css';
+@import './styles/forms.css';
+@import './styles/charts.css';
+@import './styles/update.css';
+@import './styles/categories.css';
+@import './styles/animations.css';
+@import './styles/glas.css';
+@import './styles/print.css';
+
+/* ==========================================================================
+   App-Basisfläche & Scrollbar-Utilities
+   ========================================================================== */
+html,
+body,
+#root {
+  background-color: var(--bg-canvas);
+  min-height: 100dvh;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

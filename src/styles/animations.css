@@ -1,0 +1,109 @@
+/**
+ * Modul: Apple-Motion & Spring-Feedback (src/styles/animations.css)
+ */
+
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes valuePulse {
+  0% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes resetSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.anim-view-push,
+.anim-view-pop {
+  animation: viewEnter var(--dur-view) var(--ease-apple-fluid) both;
+}
+
+.anim-fade-slide,
+.anim-banner-enter {
+  animation: fadeSlide var(--dur-view) var(--ease-apple-fluid) both;
+}
+
+.anim-modal-enter {
+  animation: modalEnter var(--dur-sheet) var(--ease-apple-fluid) both;
+}
+
+.anim-val-pulse {
+  animation: valuePulse 180ms var(--ease-apple-fluid);
+}
+
+.anim-reset-spin {
+  animation: resetSpin 360ms var(--ease-apple-fluid);
+}
+
+.touch-spring {
+  transition: transform 180ms var(--ease-apple-spring);
+}
+
+.touch-spring:active:not(:disabled) {
+  transition-duration: 100ms;
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .touch-spring,
+  .touch-spring:active:not(:disabled),
+  .anim-view-push,
+  .anim-view-pop,
+  .anim-fade-slide,
+  .anim-banner-enter,
+  .anim-modal-enter,
+  .anim-val-pulse,
+  .anim-reset-spin {
+    animation: none !important;
+    transform: none !important;
+  }
+}

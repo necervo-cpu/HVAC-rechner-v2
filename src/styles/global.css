@@ -1,0 +1,251 @@
+/**
+ * Modul: Basis-Styles, Material Symbols, Status-Pills & Buttons
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  background-color: var(--color-background);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  min-height: 100dvh;
+  max-width: 100%;
+  overflow-x: clip;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  padding-bottom: max(2rem, calc(32px + env(safe-area-inset-bottom, 0px)));
+}
+
+.numeric,
+table,
+code,
+input[type='number'],
+.value {
+  font-variant-numeric: tabular-nums;
+}
+
+button,
+a,
+label,
+[role='button'],
+.segmented-option,
+.row,
+.tab-pill {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+button,
+a,
+[role='button'],
+input,
+select,
+textarea {
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+button,
+[role='button'],
+input,
+select,
+textarea {
+  min-height: 44px;
+}
+
+button,
+[role='button'] {
+  min-width: 44px;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-size: max(16px, var(--text-body));
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+.ag-select-input:focus-visible {
+  outline: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ==========================================================================
+   GOOGLE MATERIAL SYMBOLS ROUNDED
+   ========================================================================== */
+.material-symbols-rounded {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-size: 1.25em;
+  line-height: 1;
+  vertical-align: -0.18em;
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.active .material-symbols-rounded,
+.material-symbols-rounded.is-active,
+[aria-pressed='true'] .material-symbols-rounded {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+html.icons-pending .material-symbols-rounded {
+  visibility: hidden;
+}
+
+/* ==========================================================================
+   FLÄCHEN, STATUS-PILLS & BUTTONS
+   ========================================================================== */
+.liquid-surface-inner {
+  background: var(--color-muted);
+  border: 1px solid var(--color-separator);
+  border-radius: var(--radius-control);
+}
+
+.liquid-surface-inner > * {
+  min-width: 0;
+}
+
+.liquid-surface-inner:focus-within {
+  border-color: var(--color-ring);
+}
+
+.metric-unit {
+  font-family: var(--font-sans);
+  font-size: max(12px, 0.65em);
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--color-muted-foreground);
+  margin-left: 0.22em;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: var(--radius-pill);
+  background: currentColor;
+}
+
+.settings-update-dot {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 9px;
+  height: 9px;
+  border-radius: var(--radius-pill);
+  background: var(--status-warn-border);
+  color: var(--status-warn-border);
+  border: 2px solid var(--color-background);
+}
+
+.btn-primary,
+.btn-secondary {
+  min-height: 48px;
+  padding: 0 var(--space-md);
+  border-radius: var(--radius-control);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  border: 1.5px solid transparent;
+  transition: transform var(--t-press), opacity var(--t-fast);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn-secondary {
+  background: var(--color-card);
+  border-color: var(--color-border-control);
+  color: var(--color-foreground);
+}
+
+.btn-primary:active,
+.btn-secondary:active {
+  transform: scale(0.98);
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Akkordeon / Expander für Fehlercodes & Temperaturfühler */
+.expander-body {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+
+.expander-body > div {
+  min-height: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .liquid-surface-inner:hover,
+  .btn-secondary:hover {
+    background: var(--color-surface-hover);
+  }
+
+  .btn-primary:hover {
+    opacity: 0.92;
+  }
+}
