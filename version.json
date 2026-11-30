@@ -1,5 +1,1 @@
-{
-  "version": "1.28.0",
-  "buildDate": "2026-11-27",
-  "changelog": "Umfangreiche Audit-Überarbeitung (Pakete 1–3): Korrigierte Norm- und Fachformeln (Heizkurve, § 14a EnWG, F-Gase EU 2024/573, Druckprobe, Sensoren, Magnus unter 0 °C), sicheres PWA-Update-System mit reduziertem Precache (~2,3 MB), PNG-Icons für iOS, Druckansicht sowie Mobile-, A11y- und Stabilitäts-Fixes."
-}
+{"version":"1.30.0","build":"2026-11-30T16:11:38.698Z"}
