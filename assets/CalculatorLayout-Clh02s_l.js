@@ -1,1 +1,0 @@
-import{H as e}from"./index-CVUrZrWW.js";var t=e();function n({results:e,inputs:n}){return(0,t.jsxs)(`div`,{className:`md:grid md:grid-cols-12 md:items-start md:gap-6`,children:[(0,t.jsx)(`div`,{className:`min-w-0 space-y-4 md:sticky md:top-20 md:col-span-5`,children:e}),(0,t.jsx)(`div`,{className:`mt-6 min-w-0 space-y-6 md:col-span-7 md:mt-0`,children:n})]})}export{n as t};
